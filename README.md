@@ -24,7 +24,7 @@ I'm **Gokul Mallabathula**, a Computer Science undergraduate at **VIT-AP Univers
 - 🎓 **B.Tech CSE** @ VIT-AP University (2024–2028)
 - 🤖 **ML Engineer Intern** @ FlyRank AI — embeddings, clustering, intent modelling
 - 🩺 **Health-tech:** cardiovascular risk, oncology analytics, privacy-preserving synthetic data
-- 📄 **2 papers on SSRN** · 🏆 hackathon finalist · 🌱 preparing for GSoC 2027
+- 📄 **2 papers on SSRN** · 🏆 hackathon finalist · 🌱 Open to open-source contributions
 
 ---
 
@@ -179,7 +179,7 @@ A vehicle parking system with live slot tracking and an admin dashboard.
 ├─ Data Structures & Algorithms
 ├─ Deep Learning (specialization)
 ├─ System Design
-├─ Open-source contribution (GSoC 2027 prep)
+├─ Open-source contribution
 ├─ AI Engineering (LLMs & agents)
 └─ Cloud & DevOps (Docker, Kubernetes)
 ```
